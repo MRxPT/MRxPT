@@ -26,16 +26,13 @@
 
 <p align="left">
   <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logoColor=white" />
+    <img src="https://github.com/MRxPT" />
   </a>
 
   <a href="https://linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" />
+    <img src="www.linkedin.com/in/prashant-tiwari-b7b23b305" />
   </a>
 
-  <a href="https://instagram.com/YOUR_INSTAGRAM">
-    <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logoColor=white" />
-  </a>
 </p>
 
   <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=blue" alt="Profile Visit"/>
@@ -59,7 +56,7 @@
 
 <td width="50%" align="center">
 <h3>📚 Frameworks & Libraries</h3>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,django" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,django" />
 </td>
 </tr>
 
